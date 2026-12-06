@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — SAMZ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">SAMZ<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#portofolio">Portofolio</a></li>
+      <li><a href="settings.html" class="active">Settings</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h2>Pengaturan Tampilan</h2>
+      <p class="bio">Ubah preferensi tampilan halaman di browser ini.</p>
+
+      <form class="settings-form">
+        <div class="form-group">
+          <label for="input-name">Nama Tampilan</label>
+          <input type="text" id="input-name" placeholder="SAMZ">
+        </div>
+
+        <div class="form-group">
+          <label for="input-bio">Bio Singkat</label>
+          <textarea id="input-bio" rows="3" placeholder="Web Developer, Telegram Bot Creator & Digital Builder."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="input-theme">Tema Tampilan</label>
+          <select id="input-theme">
+            <option value="dark">Gelap (Cyber Dark)</option>
+            <option value="light">Terang (Clean Light)</option>
+          </select>
+        </div>
+
+        <div class="button-row">
+          <button type="submit" class="btn-primary">Simpan Perubahan</button>
+          <button type="button" id="reset-btn" class="btn-secondary">Reset Default</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
