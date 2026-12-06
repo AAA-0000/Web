@@ -43,7 +43,7 @@ body {
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
-  z-index: 10;
+  z-index: 999;
 }
 
 .logo {
@@ -67,6 +67,10 @@ body {
   color: var(--text-muted);
   font-weight: 500;
   font-size: 0.95rem;
+  display: inline-block;
+  padding: 0.2rem 0.35rem;
+  position: relative;
+  z-index: 1000;
   transition: color 0.2s;
 }
 
@@ -96,9 +100,15 @@ body {
   text-align: center;
 }
 
+.preview-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
 .avatar {
-  width: 88px;
-  height: 88px;
+  width: 92px;
+  height: 92px;
   margin: 0 auto 1rem;
   border-radius: 50%;
   object-fit: cover;
@@ -257,6 +267,12 @@ h2 {
   min-height: 1.2em;
 }
 
+.error-text {
+  color: #f87171;
+  margin-top: 0.75rem;
+  font-size: 0.88rem;
+}
+
 .form-group {
   margin-bottom: 1.15rem;
 }
@@ -269,6 +285,8 @@ h2 {
 }
 
 input[type="text"],
+input[type="password"],
+input[type="file"],
 textarea,
 select {
   width: 100%;
@@ -281,6 +299,7 @@ select {
 }
 
 input[type="text"]:focus,
+input[type="password"]:focus,
 textarea:focus,
 select:focus {
   border-color: var(--accent);
@@ -327,83 +346,4 @@ select:focus {
   .social-grid {
     grid-template-columns: 1fr;
   }
-}
-0);
-    }
-}
-
-/* Click Effect: Subtle white shadow */
-.showcase:active {
-    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.3);
-}
-
-/* Smooth notification message */
-/* Smooth notification messages */
-/* Unified notification style */
-.notification {
-    position: fixed;
-    top: 20px;
-    right: 20px;
-    padding: 15px;
-    border-radius: 5px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    animation: slideIn 0.5s ease-in-out;
-    opacity: 0;
-    transform: translateX(100%);
-    background-color: #ffc107; /* Yellow background for all notifications */
-    color: black; /* Text color */
-}
-
-/* Success notification */
-.notification.success {
-    background-color: #28a745;
-    color: white;
-}
-
-/* Error notification */
-.notification.error {
-    background-color: #dc3545;
-    color: white;
-}
-
-/* Info notification */
-.notification.info {
-    background-color: #17a2b8;
-    color: white;
-}
-
-/* Warning notification */
-.notification.warning {
-    background-color: #ffc107;
-    color: black;
-}
-
-/* Slide in animation */
-@keyframes slideIn {
-    0% {
-        transform: translateX(100%);
-        opacity: 0;
-    }
-    100% {
-        transform: translateX(0);
-        opacity: 1;
-    }
-}
-
-/* Slide out animation */
-@keyframes slideOut {
-    0% {
-        opacity: 1;
-        transform: translateX(0);
-    }
-    100% {
-        opacity: 0;
-        transform: translateX(100%);
-    }
-}
-
-    100% {
-        opacity: 0;
-        transform: translateX(100%);
-    }
 }
