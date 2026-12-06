@@ -1,85 +1,98 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WhatsApp Bot Script</title>
-    <link rel="stylesheet" href="styles.css">
-    <script defer>
-        // Show notification with the specified message
-        function showNotification(message, type = 'info') {
-            const notification = document.createElement('div');
-            notification.classList.add('notification', type); // Add type class (success, error, info, warning)
-            notification.innerText = message;
-
-            // Append the notification to the body
-            document.body.appendChild(notification);
-
-            // Animate notification slide-in
-            setTimeout(() => {
-                notification.style.opacity = '1';
-                notification.style.transform = 'translateX(0)';
-            }, 0);
-
-            // Remove notification after 3 seconds (with slide-out animation)
-            setTimeout(() => {
-                notification.style.animation = 'slideOut 0.5s ease-in-out forwards';
-                setTimeout(() => {
-                    notification.remove();
-                }, 500); // Wait for the slide-out animation to finish before removing
-            }, 1500); // Notification stays for 3 seconds
-        }
-
-        // Example function for button with link
-        function handleButtonClick(buttonType) {
-            if (buttonType === 'link') {
-                // If there is a link, show green notification with subscribe message
-                showNotification('JANGAN LUPA SUBSCRIBE', 'success');
-            } else {
-                // For non-link buttons, show "in progress" message or another message
-                showNotification('SCRIPT MASIH DALAM UJI COBA', 'warning');
-            }
-        }
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAMZ — Portofolio & Link Resmi</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>SCRIPT BOT WHATSAPP</h1>
-        <p>Bot WhatsApp JavaScript Yang Dibuat Oleh YudaDevz!</p>
-    </header>
+  <nav class="navbar">
+    <div class="logo">SAMZ<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Beranda</a></li>
+      <li><a href="#portofolio">Portofolio</a></li>
+      <li><a href="settings.html">Settings</a></li>
+    </ul>
+  </nav>
 
-    <section class="showcases">
-        <div class="showcase showcase1">
-            <img src="images/shonhe.jpg" alt="SHONHE V3">
-            <h2>SHONHE V3</h2>
-            <p>Script Bot WhatsApp Hasil Kolaborasi YudzDev [SHO] & TngxCode [Nhe] Dengan Nama Bot SHONHEV3.</p>
-            <div class="buttons">
-                <button onclick="handleButtonClick('link'); window.location.href='https://wa.me/6285129231442?text=BELI%20SCRIPT%20BOT%20SHONHE%20V3%0A%0A-%2025K%20(5%20ORANG%20TERCEPAT)%2C%20UPDATE%2010K%20PER%20UPDATE%0A-%2045K%20FULL%20UPDATE';">Buy No Enc</button>
-                <button onclick="handleButtonClick('link'); window.location.href='https://github.com/AAA-0000';">Free Enc</button>
-            </div>
-        </div>
+  <main class="container">
+    <!-- Kartu Profil -->
+    <section class="card profile-card">
+      <div class="avatar">SZ</div>
+      <h1 id="display-name">SAMZ</h1>
+      <p id="display-bio" class="bio">Web Developer, Telegram Bot Creator & Digital Builder.</p>
 
-        <div class="showcase showcase2">
-            <div class="not-found">Not Free</div>
-            <img src="images/nakano.jpg" alt="NAKANO V4">
-            <h2>NAKANO AI V4</h2>
-            <p>Script Bot WhatsApp V4 Yang Tidak Akan Di Sebar Free, Tapi V6 - V7 Akan Disebar Free Karena Tidak Mengandung BugMenu Lagi.</p>
-            <div class="buttons">
-                <button onclick="handleButtonClick('link'); window.location.href='https://wa.me/62882008702155?text=BELI%20SCRIPT%20NAKANO%20NO%20ENC%20%20HARGA%2060K%20FREE%20PANEL%20UNLI';">Buy No Enc</button>
-                <button onclick="handleButtonClick('link'); window.location.href='https://wa.me/62882008702155?text=BELI%20SCRIPT%20NAKANO%20ENC%20HARGA%2015K';">Buy No Enc</button>
-            </div>
-        </div>
+      <!-- Tombol Sosial Media & Kontak -->
+      <div class="social-grid">
+        <a href="https://instagram.com/samz_store33" target="_blank" rel="noopener" class="social-btn ig">
+          <span>Instagram</span>
+          <small>@samz_store33</small>
+        </a>
 
-        <div class="showcase showcase3">
-            <div class="not-found">Not Found</div>
-            <img src="images/undefined.png" alt="NOT KNOWS">
-            <h2>NOT KNOWS?</h2>
-            <p>Get your WhatsApp bots running quickly with this easy-to-use script that requires no prior setup.</p>
-            <div class="buttons">
-                <button onclick="handleButtonClick('no-link')">Buy No Enc</button>
-                <button onclick="handleButtonClick('no-link')">Free Enc</button>
-            </div>
-        </div>
+        <a href="https://wa.me/6282374641012" target="_blank" rel="noopener" class="social-btn wa">
+          <span>WhatsApp</span>
+          <small>+62 823-7464-1012</small>
+        </a>
+
+        <a href="https://t.me/samzstore33" target="_blank" rel="noopener" class="social-btn tg">
+          <span>Telegram</span>
+          <small>@samzstore33</small>
+        </a>
+
+        <a href="https://www.tiktok.com/@samzzfilo" target="_blank" rel="noopener" class="social-btn tt">
+          <span>TikTok</span>
+          <small>@samzzfilo</small>
+        </a>
+      </div>
     </section>
+
+    <!-- Bagian Portofolio -->
+    <section id="portofolio" class="card">
+      <div class="section-header">
+        <h2>Portofolio & Proyek</h2>
+        <span class="badge">Aktif</span>
+      </div>
+      <div class="portfolio-list">
+        <div class="portfolio-item">
+          <h3>SAMZSTORE33 Digital Service</h3>
+          <p>Layanan digital, otomatisasi sistem, dan kebutuhan transaksi online.</p>
+          <span class="tag">Store & Layanan</span>
+        </div>
+
+        <div class="portfolio-item">
+          <h3>Web & Bot Development</h3>
+          <p>Pengembangan website statis/dinamis, bot Telegram otomatis, serta integrasi server.</p>
+          <span class="tag">Python • HTML/CSS/JS</span>
+        </div>
+
+        <div class="portfolio-item">
+          <h3>Konten Edukasi & Filsafat (@samzzfilo)</h3>
+          <p>Berbagi pemikiran kritis, logika, dan narasi singkat di TikTok.</p>
+          <span class="tag">Konten Kreatif</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Alamat Bitcoin -->
+    <section class="card btc-card">
+      <div class="section-header">
+        <h2>Bitcoin (BTC) Address</h2>
+        <span class="badge btc-badge">Native SegWit</span>
+      </div>
+      <p class="btc-note">Gunakan alamat jaringan Bitcoin (BTC) di bawah ini untuk dukungan atau pembayaran kripto:</p>
+      <div class="wallet-box">
+        <code id="btc-address">bc1qp280yg4esd2x79ducwz26wa6rlhldkw8vra7y7</code>
+        <button type="button" id="copy-btc-btn" class="btn-copy">Salin</button>
+      </div>
+      <span id="copy-status" class="copy-status"></span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 SAMZ. Dibuat dengan HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
