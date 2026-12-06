@@ -17,11 +17,35 @@
   </nav>
 
   <main class="container">
-    <section class="card">
-      <h2>Pengaturan Tampilan</h2>
-      <p class="bio">Ubah preferensi tampilan halaman di browser ini.</p>
+    <!-- Layar Password -->
+    <section id="lock-screen" class="card">
+      <h2>Akses Terkunci</h2>
+      <p class="bio">Masukkan password untuk membuka pengaturan profil.</p>
+      <form id="unlock-form">
+        <div class="form-group">
+          <label for="input-password">Password</label>
+          <input type="password" id="input-password" placeholder="Masukkan password" required>
+        </div>
+        <button type="submit" class="btn-primary">Buka Settings</button>
+        <p id="lock-error" class="error-text"></p>
+      </form>
+    </section>
+
+    <!-- Panel Pengaturan Profil -->
+    <section id="settings-panel" class="card" style="display: none;">
+      <h2>Edit Profil & Tampilan</h2>
+      <p class="bio">Ubah foto bulat, nama, bio, atau tema tampilan.</p>
+
+      <div class="preview-box">
+        <img src="avatar.jpg" alt="Preview Foto Profil" id="preview-avatar" class="avatar">
+      </div>
 
       <form class="settings-form">
+        <div class="form-group">
+          <label for="input-avatar-file">Ganti Foto Profil Bulat</label>
+          <input type="file" id="input-avatar-file" accept="image/*">
+        </div>
+
         <div class="form-group">
           <label for="input-name">Nama Tampilan</label>
           <input type="text" id="input-name" placeholder="SAMZ">
@@ -43,6 +67,7 @@
         <div class="button-row">
           <button type="submit" class="btn-primary">Simpan Perubahan</button>
           <button type="button" id="reset-btn" class="btn-secondary">Reset Default</button>
+          <button type="button" id="lock-btn" class="btn-secondary">Kunci Kembali</button>
         </div>
       </form>
     </section>
